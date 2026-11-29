@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T03:46:40.283Z",
+  "updatedAt": "2026-11-29T19:21:16.291Z",
   "sites": [
     {
       "id": "cs-lab",
@@ -64,14 +64,14 @@
       ],
       "adapter": "pulse",
       "order": 10,
-      "lastCommitAt": "2026-11-28T16:51:52Z",
-      "dataUpdatedAt": "2026-11-28T16:51:47.018Z",
+      "lastCommitAt": "2026-11-29T16:55:44Z",
+      "dataUpdatedAt": "2026-11-29T16:55:37.480Z",
       "status": "warn",
       "statusLabel": "需关注",
       "statusDetail": "18/22 源正常，1 个失败",
       "summary": {
         "label": "18/22 源正常",
-        "detail": "今日 2 条"
+        "detail": "今日 4 条"
       },
       "visibility": "public",
       "privateRounds": 0
@@ -90,8 +90,8 @@
       ],
       "adapter": "repo-rank",
       "order": 20,
-      "lastCommitAt": "2026-11-28T19:06:15Z",
-      "dataUpdatedAt": "2026-11-28T18:58:49.950Z",
+      "lastCommitAt": "2026-11-29T03:54:09Z",
+      "dataUpdatedAt": "2026-11-29T03:46:50.146Z",
       "status": "ok",
       "statusLabel": "正常",
       "statusDetail": null,

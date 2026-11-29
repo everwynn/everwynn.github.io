@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T03:46:40.283Z",
+  "updatedAt": "2026-11-29T19:21:16.291Z",
   "window": 30,
   "sites": {
     "station": {
@@ -8,10 +8,6 @@
       "d30Pv": 112,
       "d30Uv": 52,
       "series": [
-        {
-          "day": "2026-10-31",
-          "pv": 0
-        },
         {
           "day": "2026-11-01",
           "pv": 0
@@ -127,6 +123,10 @@
         {
           "day": "2026-11-29",
           "pv": 0
+        },
+        {
+          "day": "2026-11-30",
+          "pv": 0
         }
       ],
       "top": [
@@ -153,15 +153,11 @@
       ]
     },
     "cs-lab": {
-      "totalPv": 513,
-      "totalUv": 148,
-      "d30Pv": 513,
-      "d30Uv": 148,
+      "totalPv": 527,
+      "totalUv": 154,
+      "d30Pv": 527,
+      "d30Uv": 154,
       "series": [
-        {
-          "day": "2026-10-31",
-          "pv": 0
-        },
         {
           "day": "2026-11-01",
           "pv": 0
@@ -276,41 +272,45 @@
         },
         {
           "day": "2026-11-29",
-          "pv": 0
+          "pv": 13
+        },
+        {
+          "day": "2026-11-30",
+          "pv": 1
         }
       ],
       "top": [
         {
           "path": "/cs-lab/algorithms/",
-          "pv": 91
+          "pv": 92
         },
         {
           "path": "/cs-lab/",
-          "pv": 81
+          "pv": 83
         },
         {
           "path": "/cs-lab/data-structures/",
-          "pv": 62
+          "pv": 64
         },
         {
           "path": "/cs-lab/database/",
-          "pv": 29
+          "pv": 30
         },
         {
           "path": "/cs-lab/algorithms/sorting/quick-sort/",
-          "pv": 27
+          "pv": 28
         },
         {
           "path": "/cs-lab/algorithms/sorting/bubble-sort/",
-          "pv": 26
+          "pv": 27
+        },
+        {
+          "path": "/cs-lab/design-patterns/",
+          "pv": 19
         },
         {
           "path": "/cs-lab/git-workflow/",
           "pv": 19
-        },
-        {
-          "path": "/cs-lab/design-patterns/",
-          "pv": 18
         },
         {
           "path": "/cs-lab/algorithms/graph/bfs/",
@@ -322,10 +322,18 @@
         },
         {
           "path": "/cs-lab/algorithms/graph/dfs/",
-          "pv": 9
+          "pv": 10
         },
         {
           "path": "/cs-lab/algorithms/graph/dijkstra/",
+          "pv": 9
+        },
+        {
+          "path": "/cs-lab/algorithms/sorting/selection-sort/",
+          "pv": 9
+        },
+        {
+          "path": "/cs-lab/data-structures/bst/",
           "pv": 9
         },
         {
@@ -333,19 +341,11 @@
           "pv": 8
         },
         {
-          "path": "/cs-lab/algorithms/sorting/selection-sort/",
-          "pv": 8
-        },
-        {
-          "path": "/cs-lab/data-structures/bst/",
+          "path": "/cs-lab/algorithms/sorting/shell-sort/",
           "pv": 8
         },
         {
           "path": "/cs-lab/algorithms/graph/kruskal/",
-          "pv": 7
-        },
-        {
-          "path": "/cs-lab/algorithms/sorting/shell-sort/",
           "pv": 7
         },
         {
@@ -368,10 +368,6 @@
       "d30Pv": 94,
       "d30Uv": 15,
       "series": [
-        {
-          "day": "2026-10-31",
-          "pv": 0
-        },
         {
           "day": "2026-11-01",
           "pv": 0
@@ -487,6 +483,10 @@
         {
           "day": "2026-11-29",
           "pv": 0
+        },
+        {
+          "day": "2026-11-30",
+          "pv": 0
         }
       ],
       "top": [
@@ -514,10 +514,6 @@
       "d30Pv": 73,
       "d30Uv": 30,
       "series": [
-        {
-          "day": "2026-10-31",
-          "pv": 0
-        },
         {
           "day": "2026-11-01",
           "pv": 0
@@ -633,6 +629,10 @@
         {
           "day": "2026-11-29",
           "pv": 0
+        },
+        {
+          "day": "2026-11-30",
+          "pv": 0
         }
       ],
       "top": [
@@ -664,10 +664,6 @@
       "d30Pv": 24,
       "d30Uv": 8,
       "series": [
-        {
-          "day": "2026-10-31",
-          "pv": 0
-        },
         {
           "day": "2026-11-01",
           "pv": 0
@@ -783,6 +779,10 @@
         {
           "day": "2026-11-29",
           "pv": 0
+        },
+        {
+          "day": "2026-11-30",
+          "pv": 0
         }
       ],
       "top": [
@@ -830,10 +830,6 @@
       "d30Pv": 12,
       "d30Uv": 7,
       "series": [
-        {
-          "day": "2026-10-31",
-          "pv": 0
-        },
         {
           "day": "2026-11-01",
           "pv": 0
@@ -949,6 +945,10 @@
         {
           "day": "2026-11-29",
           "pv": 0
+        },
+        {
+          "day": "2026-11-30",
+          "pv": 0
         }
       ],
       "top": [
@@ -964,7 +964,7 @@
     }
   },
   "total": {
-    "pv": 828,
-    "uv": 260
+    "pv": 842,
+    "uv": 266
   }
 }
