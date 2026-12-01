@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-01T00:08:05.012Z",
+  "updatedAt": "2026-12-01T11:55:25.497Z",
   "window": 30,
   "sites": {
     "station": {
-      "totalPv": 112,
-      "totalUv": 52,
-      "d30Pv": 112,
-      "d30Uv": 52,
+      "totalPv": 118,
+      "totalUv": 55,
+      "d30Pv": 118,
+      "d30Uv": 55,
       "series": [
         {
           "day": "2026-11-02",
@@ -126,13 +126,13 @@
         },
         {
           "day": "2026-12-01",
-          "pv": 0
+          "pv": 6
         }
       ],
       "top": [
         {
           "path": "/",
-          "pv": 83
+          "pv": 89
         },
         {
           "path": "/stats/",
@@ -153,10 +153,10 @@
       ]
     },
     "cs-lab": {
-      "totalPv": 533,
-      "totalUv": 157,
-      "d30Pv": 533,
-      "d30Uv": 157,
+      "totalPv": 538,
+      "totalUv": 161,
+      "d30Pv": 538,
+      "d30Uv": 161,
       "series": [
         {
           "day": "2026-11-02",
@@ -276,17 +276,17 @@
         },
         {
           "day": "2026-12-01",
-          "pv": 0
+          "pv": 5
         }
       ],
       "top": [
         {
           "path": "/cs-lab/algorithms/",
-          "pv": 93
+          "pv": 94
         },
         {
           "path": "/cs-lab/",
-          "pv": 84
+          "pv": 85
         },
         {
           "path": "/cs-lab/data-structures/",
@@ -317,24 +317,24 @@
           "pv": 14
         },
         {
-          "path": "/cs-lab/data-structures/stack/",
+          "path": "/cs-lab/algorithms/graph/dfs/",
           "pv": 11
         },
         {
-          "path": "/cs-lab/algorithms/graph/dfs/",
-          "pv": 10
+          "path": "/cs-lab/data-structures/stack/",
+          "pv": 11
         },
         {
           "path": "/cs-lab/algorithms/graph/dijkstra/",
           "pv": 10
         },
         {
-          "path": "/cs-lab/data-structures/bst/",
+          "path": "/cs-lab/algorithms/sorting/selection-sort/",
           "pv": 10
         },
         {
-          "path": "/cs-lab/algorithms/sorting/selection-sort/",
-          "pv": 9
+          "path": "/cs-lab/data-structures/bst/",
+          "pv": 10
         },
         {
           "path": "/cs-lab/algorithms/sorting/heap-sort/",
@@ -357,16 +357,16 @@
           "pv": 5
         },
         {
-          "path": "/cs-lab/data-structures/queue/",
+          "path": "/cs-lab/algorithms/sorting/insertion-sort/",
           "pv": 5
         }
       ]
     },
     "lucky-hub": {
-      "totalPv": 94,
-      "totalUv": 15,
-      "d30Pv": 94,
-      "d30Uv": 15,
+      "totalPv": 111,
+      "totalUv": 18,
+      "d30Pv": 111,
+      "d30Uv": 18,
       "series": [
         {
           "day": "2026-11-02",
@@ -486,33 +486,33 @@
         },
         {
           "day": "2026-12-01",
-          "pv": 0
+          "pv": 17
         }
       ],
       "top": [
         {
           "path": "/lucky-hub/",
-          "pv": 41
+          "pv": 46
         },
         {
           "path": "/lucky-hub/generate/",
-          "pv": 24
+          "pv": 27
+        },
+        {
+          "path": "/lucky-hub/analysis/",
+          "pv": 23
         },
         {
           "path": "/lucky-hub/about/",
           "pv": 15
-        },
-        {
-          "path": "/lucky-hub/analysis/",
-          "pv": 14
         }
       ]
     },
     "pulse-hub": {
-      "totalPv": 73,
-      "totalUv": 30,
-      "d30Pv": 73,
-      "d30Uv": 30,
+      "totalPv": 74,
+      "totalUv": 31,
+      "d30Pv": 74,
+      "d30Uv": 31,
       "series": [
         {
           "day": "2026-11-02",
@@ -632,13 +632,13 @@
         },
         {
           "day": "2026-12-01",
-          "pv": 0
+          "pv": 1
         }
       ],
       "top": [
         {
           "path": "/pulse-hub/",
-          "pv": 45
+          "pv": 46
         },
         {
           "path": "/pulse-hub/channel/ai/",
@@ -964,7 +964,7 @@
     }
   },
   "total": {
-    "pv": 848,
-    "uv": 269
+    "pv": 877,
+    "uv": 280
   }
 }
