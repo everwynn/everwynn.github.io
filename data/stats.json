@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-02T18:17:24.594Z",
+  "updatedAt": "2026-12-03T13:32:57.522Z",
   "window": 30,
   "sites": {
     "station": {
-      "totalPv": 120,
-      "totalUv": 56,
-      "d30Pv": 120,
-      "d30Uv": 56,
+      "totalPv": 121,
+      "totalUv": 57,
+      "d30Pv": 121,
+      "d30Uv": 57,
       "series": [
         {
           "day": "2026-11-04",
@@ -126,13 +126,13 @@
         },
         {
           "day": "2026-12-03",
-          "pv": 0
+          "pv": 1
         }
       ],
       "top": [
         {
           "path": "/",
-          "pv": 91
+          "pv": 92
         },
         {
           "path": "/stats/",
@@ -153,10 +153,10 @@
       ]
     },
     "cs-lab": {
-      "totalPv": 555,
-      "totalUv": 171,
-      "d30Pv": 555,
-      "d30Uv": 171,
+      "totalPv": 598,
+      "totalUv": 176,
+      "d30Pv": 598,
+      "d30Uv": 176,
       "series": [
         {
           "day": "2026-11-04",
@@ -276,52 +276,60 @@
         },
         {
           "day": "2026-12-03",
-          "pv": 0
+          "pv": 43
         }
       ],
       "top": [
         {
           "path": "/cs-lab/algorithms/",
-          "pv": 96
+          "pv": 102
         },
         {
           "path": "/cs-lab/",
-          "pv": 87
+          "pv": 89
         },
         {
           "path": "/cs-lab/data-structures/",
-          "pv": 65
-        },
-        {
-          "path": "/cs-lab/algorithms/sorting/bubble-sort/",
-          "pv": 30
+          "pv": 66
         },
         {
           "path": "/cs-lab/algorithms/sorting/quick-sort/",
-          "pv": 30
+          "pv": 34
+        },
+        {
+          "path": "/cs-lab/algorithms/sorting/bubble-sort/",
+          "pv": 32
         },
         {
           "path": "/cs-lab/database/",
-          "pv": 30
+          "pv": 31
+        },
+        {
+          "path": "/cs-lab/git-workflow/",
+          "pv": 22
+        },
+        {
+          "path": "/cs-lab/design-patterns/",
+          "pv": 21
         },
         {
           "path": "/cs-lab/algorithms/graph/bfs/",
           "pv": 20
         },
         {
-          "path": "/cs-lab/design-patterns/",
-          "pv": 19
+          "path": "/cs-lab/algorithms/sorting/selection-sort/",
+          "pv": 13
         },
         {
-          "path": "/cs-lab/git-workflow/",
-          "pv": 19
+          "path": "/cs-lab/algorithms/sorting/shell-sort/",
+          "pv": 13
         },
         {
           "path": "/cs-lab/algorithms/graph/dfs/",
           "pv": 11
         },
         {
-          "path": "/cs-lab/algorithms/sorting/selection-sort/",
+          "path": "/cs-lab/algorithms/sorting/heap-sort/",
           "pv": 11
         },
         {
@@ -337,27 +345,19 @@
           "pv": 10
         },
         {
-          "path": "/cs-lab/algorithms/sorting/shell-sort/",
-          "pv": 9
-        },
-        {
-          "path": "/cs-lab/algorithms/sorting/heap-sort/",
-          "pv": 8
-        },
-        {
           "path": "/cs-lab/algorithms/graph/kruskal/",
           "pv": 7
         },
         {
-          "path": "/cs-lab/__smoke__/",
-          "pv": 5
-        },
-        {
-          "path": "/cs-lab/algorithms/searching/linear-search/",
-          "pv": 5
-        },
-        {
           "path": "/cs-lab/algorithms/sorting/insertion-sort/",
+          "pv": 7
+        },
+        {
+          "path": "/cs-lab/algorithms/sorting/merge-sort/",
+          "pv": 6
+        },
+        {
+          "path": "/cs-lab/__smoke__/",
           "pv": 5
         }
       ]
@@ -509,10 +509,10 @@
       ]
     },
     "pulse-hub": {
-      "totalPv": 74,
-      "totalUv": 31,
-      "d30Pv": 74,
-      "d30Uv": 31,
+      "totalPv": 76,
+      "totalUv": 32,
+      "d30Pv": 76,
+      "d30Uv": 32,
       "series": [
         {
           "day": "2026-11-04",
@@ -632,17 +632,17 @@
         },
         {
           "day": "2026-12-03",
-          "pv": 0
+          "pv": 2
         }
       ],
       "top": [
         {
           "path": "/pulse-hub/",
-          "pv": 46
+          "pv": 47
         },
         {
           "path": "/pulse-hub/channel/ai/",
-          "pv": 12
+          "pv": 13
         },
         {
           "path": "/pulse-hub/channel/finance/",
@@ -964,7 +964,7 @@
     }
   },
   "total": {
-    "pv": 911,
-    "uv": 292
+    "pv": 957,
+    "uv": 299
   }
 }
