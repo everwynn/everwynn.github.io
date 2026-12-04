@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-03T22:09:15.705Z",
+  "updatedAt": "2026-12-04T11:34:18.329Z",
   "window": 30,
   "sites": {
     "station": {
-      "totalPv": 121,
-      "totalUv": 57,
-      "d30Pv": 121,
-      "d30Uv": 57,
+      "totalPv": 122,
+      "totalUv": 58,
+      "d30Pv": 122,
+      "d30Uv": 58,
       "series": [
         {
           "day": "2026-11-05",
@@ -126,13 +126,13 @@
         },
         {
           "day": "2026-12-04",
-          "pv": 0
+          "pv": 1
         }
       ],
       "top": [
         {
           "path": "/",
-          "pv": 92
+          "pv": 93
         },
         {
           "path": "/stats/",
@@ -153,10 +153,10 @@
       ]
     },
     "cs-lab": {
-      "totalPv": 600,
-      "totalUv": 177,
-      "d30Pv": 600,
-      "d30Uv": 177,
+      "totalPv": 602,
+      "totalUv": 179,
+      "d30Pv": 602,
+      "d30Uv": 179,
       "series": [
         {
           "day": "2026-11-05",
@@ -276,7 +276,7 @@
         },
         {
           "day": "2026-12-04",
-          "pv": 0
+          "pv": 2
         }
       ],
       "top": [
@@ -294,7 +294,7 @@
         },
         {
           "path": "/cs-lab/algorithms/sorting/quick-sort/",
-          "pv": 34
+          "pv": 35
         },
         {
           "path": "/cs-lab/algorithms/sorting/bubble-sort/",
@@ -345,11 +345,11 @@
           "pv": 10
         },
         {
-          "path": "/cs-lab/algorithms/graph/kruskal/",
-          "pv": 7
+          "path": "/cs-lab/algorithms/sorting/insertion-sort/",
+          "pv": 8
         },
         {
-          "path": "/cs-lab/algorithms/sorting/insertion-sort/",
+          "path": "/cs-lab/algorithms/graph/kruskal/",
           "pv": 7
         },
         {
@@ -964,7 +964,7 @@
     }
   },
   "total": {
-    "pv": 959,
-    "uv": 300
+    "pv": 962,
+    "uv": 303
   }
 }
