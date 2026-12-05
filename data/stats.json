@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T04:26:25.741Z",
+  "updatedAt": "2026-12-05T19:21:04.541Z",
   "window": 30,
   "sites": {
     "station": {
@@ -8,10 +8,6 @@
       "d30Pv": 129,
       "d30Uv": 64,
       "series": [
-        {
-          "day": "2026-11-06",
-          "pv": 0
-        },
         {
           "day": "2026-11-07",
           "pv": 0
@@ -127,6 +123,10 @@
         {
           "day": "2026-12-05",
           "pv": 4
+        },
+        {
+          "day": "2026-12-06",
+          "pv": 0
         }
       ],
       "top": [
@@ -153,15 +153,11 @@
       ]
     },
     "cs-lab": {
-      "totalPv": 602,
-      "totalUv": 179,
-      "d30Pv": 602,
-      "d30Uv": 179,
+      "totalPv": 608,
+      "totalUv": 185,
+      "d30Pv": 608,
+      "d30Uv": 185,
       "series": [
-        {
-          "day": "2026-11-06",
-          "pv": 0
-        },
         {
           "day": "2026-11-07",
           "pv": 0
@@ -276,7 +272,11 @@
         },
         {
           "day": "2026-12-05",
-          "pv": 0
+          "pv": 2
+        },
+        {
+          "day": "2026-12-06",
+          "pv": 4
         }
       ],
       "top": [
@@ -294,11 +294,11 @@
         },
         {
           "path": "/cs-lab/algorithms/sorting/quick-sort/",
-          "pv": 35
+          "pv": 36
         },
         {
           "path": "/cs-lab/algorithms/sorting/bubble-sort/",
-          "pv": 32
+          "pv": 33
         },
         {
           "path": "/cs-lab/database/",
@@ -317,11 +317,11 @@
           "pv": 20
         },
         {
-          "path": "/cs-lab/algorithms/sorting/selection-sort/",
-          "pv": 13
+          "path": "/cs-lab/algorithms/sorting/shell-sort/",
+          "pv": 14
         },
         {
-          "path": "/cs-lab/algorithms/sorting/shell-sort/",
+          "path": "/cs-lab/algorithms/sorting/selection-sort/",
           "pv": 13
         },
         {
@@ -363,15 +363,11 @@
       ]
     },
     "lucky-hub": {
-      "totalPv": 126,
-      "totalUv": 19,
-      "d30Pv": 126,
-      "d30Uv": 19,
+      "totalPv": 127,
+      "totalUv": 20,
+      "d30Pv": 127,
+      "d30Uv": 20,
       "series": [
-        {
-          "day": "2026-11-06",
-          "pv": 0
-        },
         {
           "day": "2026-11-07",
           "pv": 0
@@ -487,12 +483,16 @@
         {
           "day": "2026-12-05",
           "pv": 0
+        },
+        {
+          "day": "2026-12-06",
+          "pv": 1
         }
       ],
       "top": [
         {
           "path": "/lucky-hub/",
-          "pv": 52
+          "pv": 53
         },
         {
           "path": "/lucky-hub/generate/",
@@ -514,10 +514,6 @@
       "d30Pv": 80,
       "d30Uv": 33,
       "series": [
-        {
-          "day": "2026-11-06",
-          "pv": 0
-        },
         {
           "day": "2026-11-07",
           "pv": 0
@@ -633,6 +629,10 @@
         {
           "day": "2026-12-05",
           "pv": 4
+        },
+        {
+          "day": "2026-12-06",
+          "pv": 0
         }
       ],
       "top": [
@@ -664,10 +664,6 @@
       "d30Pv": 24,
       "d30Uv": 8,
       "series": [
-        {
-          "day": "2026-11-06",
-          "pv": 0
-        },
         {
           "day": "2026-11-07",
           "pv": 0
@@ -783,6 +779,10 @@
         {
           "day": "2026-12-05",
           "pv": 0
+        },
+        {
+          "day": "2026-12-06",
+          "pv": 0
         }
       ],
       "top": [
@@ -825,15 +825,11 @@
       ]
     },
     "tech-radar": {
-      "totalPv": 12,
-      "totalUv": 7,
-      "d30Pv": 12,
-      "d30Uv": 7,
+      "totalPv": 13,
+      "totalUv": 8,
+      "d30Pv": 13,
+      "d30Uv": 8,
       "series": [
-        {
-          "day": "2026-11-06",
-          "pv": 0
-        },
         {
           "day": "2026-11-07",
           "pv": 0
@@ -949,12 +945,16 @@
         {
           "day": "2026-12-05",
           "pv": 0
+        },
+        {
+          "day": "2026-12-06",
+          "pv": 1
         }
       ],
       "top": [
         {
           "path": "/tech-radar/",
-          "pv": 9
+          "pv": 10
         },
         {
           "path": "/tech-radar/compat/",
@@ -964,7 +964,7 @@
     }
   },
   "total": {
-    "pv": 973,
-    "uv": 310
+    "pv": 981,
+    "uv": 318
   }
 }
