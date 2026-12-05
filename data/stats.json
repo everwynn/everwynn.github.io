@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-04T19:44:50.600Z",
+  "updatedAt": "2026-12-05T04:26:25.741Z",
   "window": 30,
   "sites": {
     "station": {
-      "totalPv": 125,
-      "totalUv": 61,
-      "d30Pv": 125,
-      "d30Uv": 61,
+      "totalPv": 129,
+      "totalUv": 64,
+      "d30Pv": 129,
+      "d30Uv": 64,
       "series": [
         {
           "day": "2026-11-06",
@@ -126,13 +126,13 @@
         },
         {
           "day": "2026-12-05",
-          "pv": 0
+          "pv": 4
         }
       ],
       "top": [
         {
           "path": "/",
-          "pv": 96
+          "pv": 100
         },
         {
           "path": "/stats/",
@@ -509,10 +509,10 @@
       ]
     },
     "pulse-hub": {
-      "totalPv": 76,
-      "totalUv": 32,
-      "d30Pv": 76,
-      "d30Uv": 32,
+      "totalPv": 80,
+      "totalUv": 33,
+      "d30Pv": 80,
+      "d30Uv": 33,
       "series": [
         {
           "day": "2026-11-06",
@@ -632,13 +632,13 @@
         },
         {
           "day": "2026-12-05",
-          "pv": 0
+          "pv": 4
         }
       ],
       "top": [
         {
           "path": "/pulse-hub/",
-          "pv": 47
+          "pv": 51
         },
         {
           "path": "/pulse-hub/channel/ai/",
@@ -964,7 +964,7 @@
     }
   },
   "total": {
-    "pv": 965,
-    "uv": 306
+    "pv": 973,
+    "uv": 310
   }
 }
