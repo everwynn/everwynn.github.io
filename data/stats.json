@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T19:21:04.541Z",
+  "updatedAt": "2026-12-06T03:59:50.455Z",
   "window": 30,
   "sites": {
     "station": {
@@ -153,10 +153,10 @@
       ]
     },
     "cs-lab": {
-      "totalPv": 608,
-      "totalUv": 185,
-      "d30Pv": 608,
-      "d30Uv": 185,
+      "totalPv": 632,
+      "totalUv": 203,
+      "d30Pv": 632,
+      "d30Uv": 203,
       "series": [
         {
           "day": "2026-11-07",
@@ -276,41 +276,41 @@
         },
         {
           "day": "2026-12-06",
-          "pv": 4
+          "pv": 28
         }
       ],
       "top": [
         {
           "path": "/cs-lab/algorithms/",
-          "pv": 102
+          "pv": 103
         },
         {
           "path": "/cs-lab/",
-          "pv": 89
+          "pv": 91
         },
         {
           "path": "/cs-lab/data-structures/",
-          "pv": 67
+          "pv": 68
         },
         {
           "path": "/cs-lab/algorithms/sorting/quick-sort/",
-          "pv": 36
+          "pv": 37
         },
         {
           "path": "/cs-lab/algorithms/sorting/bubble-sort/",
-          "pv": 33
+          "pv": 35
         },
         {
           "path": "/cs-lab/database/",
           "pv": 31
         },
         {
-          "path": "/cs-lab/git-workflow/",
+          "path": "/cs-lab/design-patterns/",
           "pv": 22
         },
         {
-          "path": "/cs-lab/design-patterns/",
-          "pv": 21
+          "path": "/cs-lab/git-workflow/",
+          "pv": 22
         },
         {
           "path": "/cs-lab/algorithms/graph/bfs/",
@@ -326,11 +326,11 @@
         },
         {
           "path": "/cs-lab/algorithms/graph/dfs/",
-          "pv": 11
+          "pv": 12
         },
         {
           "path": "/cs-lab/algorithms/sorting/heap-sort/",
-          "pv": 11
+          "pv": 12
         },
         {
           "path": "/cs-lab/data-structures/stack/",
@@ -346,7 +346,7 @@
         },
         {
           "path": "/cs-lab/algorithms/sorting/insertion-sort/",
-          "pv": 8
+          "pv": 9
         },
         {
           "path": "/cs-lab/algorithms/graph/kruskal/",
@@ -354,7 +354,7 @@
         },
         {
           "path": "/cs-lab/algorithms/sorting/merge-sort/",
-          "pv": 6
+          "pv": 7
         },
         {
           "path": "/cs-lab/__smoke__/",
@@ -964,7 +964,7 @@
     }
   },
   "total": {
-    "pv": 981,
-    "uv": 318
+    "pv": 1005,
+    "uv": 336
   }
 }
