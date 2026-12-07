@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-06T19:21:03.574Z",
+  "updatedAt": "2026-12-07T04:19:31.902Z",
   "window": 30,
   "sites": {
     "station": {
-      "totalPv": 132,
-      "totalUv": 66,
-      "d30Pv": 132,
-      "d30Uv": 66,
+      "totalPv": 146,
+      "totalUv": 70,
+      "d30Pv": 146,
+      "d30Uv": 70,
       "series": [
         {
           "day": "2026-11-08",
@@ -126,13 +126,13 @@
         },
         {
           "day": "2026-12-07",
-          "pv": 0
+          "pv": 14
         }
       ],
       "top": [
         {
           "path": "/",
-          "pv": 103
+          "pv": 113
         },
         {
           "path": "/stats/",
@@ -141,6 +141,10 @@
         {
           "path": "/whimsy-hub/",
           "pv": 5
+        },
+        {
+          "path": "/cards/",
+          "pv": 4
         },
         {
           "path": "/about/",
@@ -153,10 +157,10 @@
       ]
     },
     "cs-lab": {
-      "totalPv": 666,
-      "totalUv": 229,
-      "d30Pv": 666,
-      "d30Uv": 229,
+      "totalPv": 670,
+      "totalUv": 230,
+      "d30Pv": 670,
+      "d30Uv": 230,
       "series": [
         {
           "day": "2026-11-08",
@@ -276,13 +280,13 @@
         },
         {
           "day": "2026-12-07",
-          "pv": 4
+          "pv": 8
         }
       ],
       "top": [
         {
           "path": "/cs-lab/algorithms/",
-          "pv": 110
+          "pv": 112
         },
         {
           "path": "/cs-lab/",
@@ -318,7 +322,7 @@
         },
         {
           "path": "/cs-lab/algorithms/sorting/shell-sort/",
-          "pv": 15
+          "pv": 16
         },
         {
           "path": "/cs-lab/algorithms/sorting/selection-sort/",
@@ -333,15 +337,15 @@
           "pv": 13
         },
         {
+          "path": "/cs-lab/algorithms/sorting/insertion-sort/",
+          "pv": 12
+        },
+        {
           "path": "/cs-lab/data-structures/stack/",
           "pv": 12
         },
         {
           "path": "/cs-lab/algorithms/graph/dijkstra/",
-          "pv": 11
-        },
-        {
-          "path": "/cs-lab/algorithms/sorting/insertion-sort/",
           "pv": 11
         },
         {
@@ -964,7 +968,7 @@
     }
   },
   "total": {
-    "pv": 1058,
-    "uv": 368
+    "pv": 1076,
+    "uv": 373
   }
 }
