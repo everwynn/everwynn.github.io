@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T04:19:31.902Z",
+  "updatedAt": "2026-12-08T00:33:58.033Z",
   "sites": [
     {
       "id": "cs-lab",
@@ -38,14 +38,14 @@
       ],
       "adapter": "lucky",
       "order": 60,
-      "lastCommitAt": "2026-12-06T08:13:49Z",
-      "dataUpdatedAt": "2026-12-04T13:32:33.818Z",
+      "lastCommitAt": "2026-12-07T11:14:05Z",
+      "dataUpdatedAt": "2026-12-07T10:55:30.176Z",
       "status": "ok",
       "statusLabel": "正常",
-      "statusDetail": "最近成功 12-04",
+      "statusDetail": "最近成功 12-07",
       "summary": {
-        "label": "第 2026139 期",
-        "detail": "共 2097 期"
+        "label": "第 2026140 期",
+        "detail": "共 2098 期"
       },
       "visibility": "public",
       "privateRounds": 0
@@ -64,14 +64,14 @@
       ],
       "adapter": "pulse",
       "order": 10,
-      "lastCommitAt": "2026-12-06T17:05:20Z",
-      "dataUpdatedAt": "2026-12-06T17:05:12.384Z",
+      "lastCommitAt": "2026-12-07T21:50:56Z",
+      "dataUpdatedAt": "2026-12-07T21:50:50.512Z",
       "status": "warn",
       "statusLabel": "需关注",
       "statusDetail": "18/22 源正常，1 个失败",
       "summary": {
         "label": "18/22 源正常",
-        "detail": "今日 13 条"
+        "detail": "今日 32 条"
       },
       "visibility": "public",
       "privateRounds": 0
@@ -90,8 +90,8 @@
       ],
       "adapter": "repo-rank",
       "order": 20,
-      "lastCommitAt": "2026-12-06T19:28:45Z",
-      "dataUpdatedAt": "2026-12-06T19:21:08.931Z",
+      "lastCommitAt": "2026-12-07T04:26:57Z",
+      "dataUpdatedAt": "2026-12-07T04:19:16.548Z",
       "status": "ok",
       "statusLabel": "正常",
       "statusDetail": null,
@@ -187,7 +187,7 @@
       ],
       "adapter": "commit",
       "order": 70,
-      "lastCommitAt": "2026-12-07T03:05:12Z",
+      "lastCommitAt": "2026-12-07T13:40:03Z",
       "dataUpdatedAt": null,
       "status": "ok",
       "statusLabel": "正常",
