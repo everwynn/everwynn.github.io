@@ -1,17 +1,13 @@
 {
-  "updatedAt": "2026-12-08T08:17:27.754Z",
+  "updatedAt": "2026-12-08T22:27:02.554Z",
   "window": 30,
   "sites": {
     "station": {
       "totalPv": 150,
       "totalUv": 72,
-      "d30Pv": 146,
-      "d30Uv": 71,
+      "d30Pv": 125,
+      "d30Uv": 68,
       "series": [
-        {
-          "day": "2026-11-09",
-          "pv": 21
-        },
         {
           "day": "2026-11-10",
           "pv": 11
@@ -127,20 +123,20 @@
         {
           "day": "2026-12-08",
           "pv": 2
+        },
+        {
+          "day": "2026-12-09",
+          "pv": 0
         }
       ],
       "top": [
         {
           "path": "/",
-          "pv": 113
+          "pv": 103
         },
         {
           "path": "/stats/",
-          "pv": 18
-        },
-        {
-          "path": "/whimsy-hub/",
-          "pv": 5
+          "pv": 10
         },
         {
           "path": "/cards/",
@@ -153,19 +149,19 @@
         {
           "path": "/probe-retry",
           "pv": 3
+        },
+        {
+          "path": "/whimsy-hub/",
+          "pv": 2
         }
       ]
     },
     "cs-lab": {
-      "totalPv": 696,
-      "totalUv": 241,
-      "d30Pv": 674,
-      "d30Uv": 236,
+      "totalPv": 702,
+      "totalUv": 247,
+      "d30Pv": 647,
+      "d30Uv": 235,
       "series": [
-        {
-          "day": "2026-11-09",
-          "pv": 33
-        },
         {
           "day": "2026-11-10",
           "pv": 15
@@ -280,21 +276,25 @@
         },
         {
           "day": "2026-12-08",
-          "pv": 21
+          "pv": 23
+        },
+        {
+          "day": "2026-12-09",
+          "pv": 4
         }
       ],
       "top": [
         {
           "path": "/cs-lab/algorithms/",
-          "pv": 116
+          "pv": 111
         },
         {
           "path": "/cs-lab/",
-          "pv": 91
+          "pv": 86
         },
         {
           "path": "/cs-lab/data-structures/",
-          "pv": 68
+          "pv": 62
         },
         {
           "path": "/cs-lab/algorithms/sorting/quick-sort/",
@@ -302,55 +302,55 @@
         },
         {
           "path": "/cs-lab/algorithms/sorting/bubble-sort/",
-          "pv": 39
+          "pv": 35
         },
         {
           "path": "/cs-lab/database/",
           "pv": 31
         },
         {
-          "path": "/cs-lab/git-workflow/",
-          "pv": 22
-        },
-        {
           "path": "/cs-lab/algorithms/graph/bfs/",
           "pv": 21
         },
         {
+          "path": "/cs-lab/git-workflow/",
+          "pv": 21
+        },
+        {
           "path": "/cs-lab/design-patterns/",
-          "pv": 20
+          "pv": 18
         },
         {
           "path": "/cs-lab/algorithms/sorting/shell-sort/",
           "pv": 17
         },
         {
-          "path": "/cs-lab/algorithms/sorting/selection-sort/",
-          "pv": 14
-        },
-        {
           "path": "/cs-lab/algorithms/graph/dfs/",
           "pv": 13
         },
         {
-          "path": "/cs-lab/algorithms/sorting/heap-sort/",
+          "path": "/cs-lab/algorithms/sorting/selection-sort/",
           "pv": 13
+        },
+        {
+          "path": "/cs-lab/algorithms/graph/dijkstra/",
+          "pv": 12
+        },
+        {
+          "path": "/cs-lab/algorithms/sorting/heap-sort/",
+          "pv": 12
         },
         {
           "path": "/cs-lab/algorithms/sorting/insertion-sort/",
           "pv": 12
         },
         {
-          "path": "/cs-lab/algorithms/graph/dijkstra/",
-          "pv": 11
-        },
-        {
           "path": "/cs-lab/data-structures/stack/",
-          "pv": 11
+          "pv": 10
         },
         {
           "path": "/cs-lab/data-structures/bst/",
-          "pv": 10
+          "pv": 9
         },
         {
           "path": "/cs-lab/algorithms/sorting/merge-sort/",
@@ -369,13 +369,9 @@
     "lucky-hub": {
       "totalPv": 139,
       "totalUv": 22,
-      "d30Pv": 136,
-      "d30Uv": 20,
+      "d30Pv": 135,
+      "d30Uv": 19,
       "series": [
-        {
-          "day": "2026-11-09",
-          "pv": 1
-        },
         {
           "day": "2026-11-10",
           "pv": 21
@@ -491,12 +487,16 @@
         {
           "day": "2026-12-08",
           "pv": 0
+        },
+        {
+          "day": "2026-12-09",
+          "pv": 0
         }
       ],
       "top": [
         {
           "path": "/lucky-hub/",
-          "pv": 55
+          "pv": 54
         },
         {
           "path": "/lucky-hub/generate/",
@@ -513,15 +513,11 @@
       ]
     },
     "pulse-hub": {
-      "totalPv": 83,
-      "totalUv": 34,
-      "d30Pv": 82,
+      "totalPv": 86,
+      "totalUv": 37,
+      "d30Pv": 79,
       "d30Uv": 33,
       "series": [
-        {
-          "day": "2026-11-09",
-          "pv": 6
-        },
         {
           "day": "2026-11-10",
           "pv": 12
@@ -637,16 +633,20 @@
         {
           "day": "2026-12-08",
           "pv": 0
+        },
+        {
+          "day": "2026-12-09",
+          "pv": 3
         }
       ],
       "top": [
         {
           "path": "/pulse-hub/",
-          "pv": 53
+          "pv": 49
         },
         {
           "path": "/pulse-hub/channel/ai/",
-          "pv": 13
+          "pv": 11
         },
         {
           "path": "/pulse-hub/channel/finance/",
@@ -657,21 +657,29 @@
           "pv": 4
         },
         {
+          "path": "/pulse-hub/about/",
+          "pv": 1
+        },
+        {
+          "path": "/pulse-hub/daily/",
+          "pv": 1
+        },
+        {
           "path": "/pulse-hub/daily/2026-11-13/",
+          "pv": 1
+        },
+        {
+          "path": "/pulse-hub/daily/2026-12-03/",
           "pv": 1
         }
       ]
     },
     "repo-rank": {
-      "totalPv": 25,
-      "totalUv": 9,
+      "totalPv": 26,
+      "totalUv": 10,
       "d30Pv": 25,
       "d30Uv": 9,
       "series": [
-        {
-          "day": "2026-11-09",
-          "pv": 1
-        },
         {
           "day": "2026-11-10",
           "pv": 0
@@ -786,6 +794,10 @@
         },
         {
           "day": "2026-12-08",
+          "pv": 1
+        },
+        {
+          "day": "2026-12-09",
           "pv": 0
         }
       ],
@@ -829,15 +841,11 @@
       ]
     },
     "tech-radar": {
-      "totalPv": 13,
-      "totalUv": 8,
+      "totalPv": 14,
+      "totalUv": 9,
       "d30Pv": 13,
       "d30Uv": 8,
       "series": [
-        {
-          "day": "2026-11-09",
-          "pv": 1
-        },
         {
           "day": "2026-11-10",
           "pv": 2
@@ -953,22 +961,30 @@
         {
           "day": "2026-12-08",
           "pv": 0
+        },
+        {
+          "day": "2026-12-09",
+          "pv": 1
         }
       ],
       "top": [
         {
           "path": "/tech-radar/",
-          "pv": 10
+          "pv": 9
         },
         {
           "path": "/tech-radar/compat/",
           "pv": 3
+        },
+        {
+          "path": "/tech-radar/about/",
+          "pv": 1
         }
       ]
     }
   },
   "total": {
-    "pv": 1106,
-    "uv": 386
+    "pv": 1117,
+    "uv": 397
   }
 }
