@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-08T00:33:58.033Z",
+  "updatedAt": "2026-12-08T08:17:27.754Z",
   "window": 30,
   "sites": {
     "station": {
-      "totalPv": 148,
-      "totalUv": 71,
-      "d30Pv": 144,
-      "d30Uv": 70,
+      "totalPv": 150,
+      "totalUv": 72,
+      "d30Pv": 146,
+      "d30Uv": 71,
       "series": [
         {
           "day": "2026-11-09",
@@ -126,13 +126,13 @@
         },
         {
           "day": "2026-12-08",
-          "pv": 0
+          "pv": 2
         }
       ],
       "top": [
         {
           "path": "/",
-          "pv": 111
+          "pv": 113
         },
         {
           "path": "/stats/",
@@ -157,10 +157,10 @@
       ]
     },
     "cs-lab": {
-      "totalPv": 680,
-      "totalUv": 239,
-      "d30Pv": 658,
-      "d30Uv": 234,
+      "totalPv": 696,
+      "totalUv": 241,
+      "d30Pv": 674,
+      "d30Uv": 236,
       "series": [
         {
           "day": "2026-11-09",
@@ -280,29 +280,29 @@
         },
         {
           "day": "2026-12-08",
-          "pv": 5
+          "pv": 21
         }
       ],
       "top": [
         {
           "path": "/cs-lab/algorithms/",
-          "pv": 111
+          "pv": 116
         },
         {
           "path": "/cs-lab/",
-          "pv": 85
+          "pv": 91
         },
         {
           "path": "/cs-lab/data-structures/",
-          "pv": 67
+          "pv": 68
         },
         {
           "path": "/cs-lab/algorithms/sorting/quick-sort/",
-          "pv": 40
+          "pv": 41
         },
         {
           "path": "/cs-lab/algorithms/sorting/bubble-sort/",
-          "pv": 37
+          "pv": 39
         },
         {
           "path": "/cs-lab/database/",
@@ -322,7 +322,7 @@
         },
         {
           "path": "/cs-lab/algorithms/sorting/shell-sort/",
-          "pv": 16
+          "pv": 17
         },
         {
           "path": "/cs-lab/algorithms/sorting/selection-sort/",
@@ -968,7 +968,7 @@
     }
   },
   "total": {
-    "pv": 1088,
-    "uv": 383
+    "pv": 1106,
+    "uv": 386
   }
 }
