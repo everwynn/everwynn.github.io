@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-08T22:27:02.554Z",
+  "updatedAt": "2026-12-09T07:43:38.592Z",
   "window": 30,
   "sites": {
     "station": {
-      "totalPv": 150,
-      "totalUv": 72,
-      "d30Pv": 125,
-      "d30Uv": 68,
+      "totalPv": 152,
+      "totalUv": 73,
+      "d30Pv": 127,
+      "d30Uv": 69,
       "series": [
         {
           "day": "2026-11-10",
@@ -126,13 +126,13 @@
         },
         {
           "day": "2026-12-09",
-          "pv": 0
+          "pv": 2
         }
       ],
       "top": [
         {
           "path": "/",
-          "pv": 103
+          "pv": 105
         },
         {
           "path": "/stats/",
@@ -157,10 +157,10 @@
       ]
     },
     "cs-lab": {
-      "totalPv": 702,
-      "totalUv": 247,
-      "d30Pv": 647,
-      "d30Uv": 235,
+      "totalPv": 710,
+      "totalUv": 252,
+      "d30Pv": 655,
+      "d30Uv": 240,
       "series": [
         {
           "day": "2026-11-10",
@@ -280,13 +280,13 @@
         },
         {
           "day": "2026-12-09",
-          "pv": 4
+          "pv": 12
         }
       ],
       "top": [
         {
           "path": "/cs-lab/algorithms/",
-          "pv": 111
+          "pv": 112
         },
         {
           "path": "/cs-lab/",
@@ -298,7 +298,7 @@
         },
         {
           "path": "/cs-lab/algorithms/sorting/quick-sort/",
-          "pv": 41
+          "pv": 43
         },
         {
           "path": "/cs-lab/algorithms/sorting/bubble-sort/",
@@ -325,16 +325,16 @@
           "pv": 17
         },
         {
+          "path": "/cs-lab/algorithms/graph/dijkstra/",
+          "pv": 14
+        },
+        {
           "path": "/cs-lab/algorithms/graph/dfs/",
           "pv": 13
         },
         {
           "path": "/cs-lab/algorithms/sorting/selection-sort/",
           "pv": 13
-        },
-        {
-          "path": "/cs-lab/algorithms/graph/dijkstra/",
-          "pv": 12
         },
         {
           "path": "/cs-lab/algorithms/sorting/heap-sort/",
@@ -513,10 +513,10 @@
       ]
     },
     "pulse-hub": {
-      "totalPv": 86,
-      "totalUv": 37,
-      "d30Pv": 79,
-      "d30Uv": 33,
+      "totalPv": 103,
+      "totalUv": 45,
+      "d30Pv": 96,
+      "d30Uv": 41,
       "series": [
         {
           "day": "2026-11-10",
@@ -636,13 +636,13 @@
         },
         {
           "day": "2026-12-09",
-          "pv": 3
+          "pv": 20
         }
       ],
       "top": [
         {
           "path": "/pulse-hub/",
-          "pv": 49
+          "pv": 53
         },
         {
           "path": "/pulse-hub/channel/ai/",
@@ -654,7 +654,7 @@
         },
         {
           "path": "/pulse-hub/channel/tech/",
-          "pv": 4
+          "pv": 11
         },
         {
           "path": "/pulse-hub/about/",
@@ -669,16 +669,40 @@
           "pv": 1
         },
         {
+          "path": "/pulse-hub/daily/2026-11-27/",
+          "pv": 1
+        },
+        {
+          "path": "/pulse-hub/daily/2026-11-28/",
+          "pv": 1
+        },
+        {
+          "path": "/pulse-hub/daily/2026-12-01/",
+          "pv": 1
+        },
+        {
           "path": "/pulse-hub/daily/2026-12-03/",
+          "pv": 1
+        },
+        {
+          "path": "/pulse-hub/daily/2026-12-05/",
+          "pv": 1
+        },
+        {
+          "path": "/pulse-hub/daily/2026-12-06/",
+          "pv": 1
+        },
+        {
+          "path": "/pulse-hub/sources/",
           "pv": 1
         }
       ]
     },
     "repo-rank": {
-      "totalPv": 26,
-      "totalUv": 10,
-      "d30Pv": 25,
-      "d30Uv": 9,
+      "totalPv": 27,
+      "totalUv": 11,
+      "d30Pv": 26,
+      "d30Uv": 10,
       "series": [
         {
           "day": "2026-11-10",
@@ -798,7 +822,7 @@
         },
         {
           "day": "2026-12-09",
-          "pv": 0
+          "pv": 1
         }
       ],
       "top": [
@@ -815,16 +839,16 @@
           "pv": 3
         },
         {
+          "path": "/repo-rank/about/",
+          "pv": 2
+        },
+        {
           "path": "/repo-rank/ai/",
           "pv": 2
         },
         {
           "path": "/repo-rank/dev/java/new/",
           "pv": 2
-        },
-        {
-          "path": "/repo-rank/about/",
-          "pv": 1
         },
         {
           "path": "/repo-rank/ai/agent-tools/",
@@ -984,7 +1008,7 @@
     }
   },
   "total": {
-    "pv": 1117,
-    "uv": 397
+    "pv": 1145,
+    "uv": 412
   }
 }
