@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T01:33:00.366Z",
+  "updatedAt": "2026-12-10T11:20:24.500Z",
   "window": 30,
   "sites": {
     "station": {
@@ -153,10 +153,10 @@
       ]
     },
     "cs-lab": {
-      "totalPv": 715,
-      "totalUv": 256,
-      "d30Pv": 645,
-      "d30Uv": 237,
+      "totalPv": 753,
+      "totalUv": 262,
+      "d30Pv": 683,
+      "d30Uv": 243,
       "series": [
         {
           "day": "2026-11-11",
@@ -276,13 +276,13 @@
         },
         {
           "day": "2026-12-10",
-          "pv": 3
+          "pv": 41
         }
       ],
       "top": [
         {
           "path": "/cs-lab/algorithms/",
-          "pv": 112
+          "pv": 115
         },
         {
           "path": "/cs-lab/",
@@ -290,30 +290,34 @@
         },
         {
           "path": "/cs-lab/data-structures/",
-          "pv": 56
+          "pv": 57
         },
         {
           "path": "/cs-lab/algorithms/sorting/quick-sort/",
-          "pv": 42
+          "pv": 49
         },
         {
           "path": "/cs-lab/algorithms/sorting/bubble-sort/",
-          "pv": 34
+          "pv": 36
         },
         {
           "path": "/cs-lab/database/",
           "pv": 31
         },
         {
+          "path": "/cs-lab/git-workflow/",
+          "pv": 23
+        },
+        {
           "path": "/cs-lab/algorithms/graph/bfs/",
           "pv": 21
         },
         {
-          "path": "/cs-lab/git-workflow/",
+          "path": "/cs-lab/algorithms/sorting/shell-sort/",
           "pv": 21
         },
         {
-          "path": "/cs-lab/algorithms/sorting/shell-sort/",
+          "path": "/cs-lab/algorithms/sorting/heap-sort/",
           "pv": 17
         },
         {
@@ -321,27 +325,27 @@
           "pv": 17
         },
         {
-          "path": "/cs-lab/algorithms/graph/dijkstra/",
-          "pv": 14
+          "path": "/cs-lab/algorithms/sorting/insertion-sort/",
+          "pv": 16
         },
         {
           "path": "/cs-lab/algorithms/sorting/selection-sort/",
-          "pv": 13
+          "pv": 15
+        },
+        {
+          "path": "/cs-lab/algorithms/graph/dijkstra/",
+          "pv": 14
         },
         {
           "path": "/cs-lab/algorithms/graph/dfs/",
           "pv": 12
         },
         {
-          "path": "/cs-lab/algorithms/sorting/heap-sort/",
-          "pv": 12
-        },
-        {
-          "path": "/cs-lab/algorithms/sorting/insertion-sort/",
-          "pv": 12
-        },
-        {
           "path": "/cs-lab/algorithms/sorting/merge-sort/",
+          "pv": 11
+        },
+        {
+          "path": "/cs-lab/algorithms/sorting/counting-sort/",
           "pv": 8
         },
         {
@@ -355,10 +359,6 @@
         {
           "path": "/cs-lab/algorithms/graph/kruskal/",
           "pv": 7
-        },
-        {
-          "path": "/cs-lab/algorithms/searching/linear-search/",
-          "pv": 6
         }
       ]
     },
@@ -1012,7 +1012,7 @@
     }
   },
   "total": {
-    "pv": 1155,
-    "uv": 419
+    "pv": 1193,
+    "uv": 425
   }
 }
