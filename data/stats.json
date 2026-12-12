@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-12T04:17:48.389Z",
+  "updatedAt": "2026-12-12T12:21:15.351Z",
   "window": 30,
   "sites": {
     "station": {
-      "totalPv": 162,
-      "totalUv": 79,
-      "d30Pv": 119,
-      "d30Uv": 69,
+      "totalPv": 163,
+      "totalUv": 80,
+      "d30Pv": 120,
+      "d30Uv": 70,
       "series": [
         {
           "day": "2026-11-13",
@@ -126,13 +126,13 @@
         },
         {
           "day": "2026-12-12",
-          "pv": 1
+          "pv": 2
         }
       ],
       "top": [
         {
           "path": "/",
-          "pv": 100
+          "pv": 101
         },
         {
           "path": "/stats/",
@@ -153,10 +153,10 @@
       ]
     },
     "cs-lab": {
-      "totalPv": 762,
-      "totalUv": 268,
-      "d30Pv": 651,
-      "d30Uv": 237,
+      "totalPv": 764,
+      "totalUv": 269,
+      "d30Pv": 653,
+      "d30Uv": 238,
       "series": [
         {
           "day": "2026-11-13",
@@ -276,13 +276,13 @@
         },
         {
           "day": "2026-12-12",
-          "pv": 1
+          "pv": 3
         }
       ],
       "top": [
         {
           "path": "/cs-lab/algorithms/",
-          "pv": 107
+          "pv": 108
         },
         {
           "path": "/cs-lab/",
@@ -298,7 +298,7 @@
         },
         {
           "path": "/cs-lab/algorithms/sorting/bubble-sort/",
-          "pv": 36
+          "pv": 37
         },
         {
           "path": "/cs-lab/database/",
@@ -509,10 +509,10 @@
       ]
     },
     "pulse-hub": {
-      "totalPv": 110,
-      "totalUv": 51,
-      "d30Pv": 87,
-      "d30Uv": 42,
+      "totalPv": 113,
+      "totalUv": 54,
+      "d30Pv": 90,
+      "d30Uv": 45,
       "series": [
         {
           "day": "2026-11-13",
@@ -632,7 +632,7 @@
         },
         {
           "day": "2026-12-12",
-          "pv": 5
+          "pv": 8
         }
       ],
       "top": [
@@ -665,11 +665,23 @@
           "pv": 1
         },
         {
+          "path": "/pulse-hub/daily/2026-10-30/",
+          "pv": 1
+        },
+        {
           "path": "/pulse-hub/daily/2026-11-03/",
           "pv": 1
         },
         {
+          "path": "/pulse-hub/daily/2026-11-04/",
+          "pv": 1
+        },
+        {
           "path": "/pulse-hub/daily/2026-11-13/",
+          "pv": 1
+        },
+        {
+          "path": "/pulse-hub/daily/2026-11-19/",
           "pv": 1
         },
         {
@@ -703,22 +715,14 @@
         {
           "path": "/pulse-hub/daily/2026-12-06/",
           "pv": 1
-        },
-        {
-          "path": "/pulse-hub/search/",
-          "pv": 1
-        },
-        {
-          "path": "/pulse-hub/sources/",
-          "pv": 1
         }
       ]
     },
     "repo-rank": {
-      "totalPv": 32,
-      "totalUv": 15,
-      "d30Pv": 31,
-      "d30Uv": 14,
+      "totalPv": 35,
+      "totalUv": 18,
+      "d30Pv": 34,
+      "d30Uv": 17,
       "series": [
         {
           "day": "2026-11-13",
@@ -838,7 +842,7 @@
         },
         {
           "day": "2026-12-12",
-          "pv": 3
+          "pv": 6
         }
       ],
       "top": [
@@ -879,6 +883,10 @@
           "pv": 1
         },
         {
+          "path": "/repo-rank/audio/music/",
+          "pv": 1
+        },
+        {
           "path": "/repo-rank/dev/csharp/",
           "pv": 1
         },
@@ -887,7 +895,15 @@
           "pv": 1
         },
         {
+          "path": "/repo-rank/dev/javascript/",
+          "pv": 1
+        },
+        {
           "path": "/repo-rank/dev/scala/",
+          "pv": 1
+        },
+        {
+          "path": "/repo-rank/dev/typescript/",
           "pv": 1
         },
         {
@@ -1040,7 +1056,7 @@
     }
   },
   "total": {
-    "pv": 1221,
-    "uv": 446
+    "pv": 1230,
+    "uv": 454
   }
 }
