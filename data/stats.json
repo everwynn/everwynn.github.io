@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T02:31:26.041Z",
+  "updatedAt": "2026-12-14T10:50:45.949Z",
   "window": 30,
   "sites": {
     "station": {
@@ -509,10 +509,10 @@
       ]
     },
     "pulse-hub": {
-      "totalPv": 134,
-      "totalUv": 63,
-      "d30Pv": 108,
-      "d30Uv": 53,
+      "totalPv": 137,
+      "totalUv": 66,
+      "d30Pv": 111,
+      "d30Uv": 56,
       "series": [
         {
           "day": "2026-11-15",
@@ -632,7 +632,7 @@
         },
         {
           "day": "2026-12-14",
-          "pv": 0
+          "pv": 3
         }
       ],
       "top": [
@@ -662,6 +662,10 @@
         },
         {
           "path": "/pulse-hub/about/",
+          "pv": 1
+        },
+        {
+          "path": "/pulse-hub/daily/2026-10-15/",
           "pv": 1
         },
         {
@@ -697,32 +701,28 @@
           "pv": 1
         },
         {
+          "path": "/pulse-hub/daily/2026-11-07/",
+          "pv": 1
+        },
+        {
           "path": "/pulse-hub/daily/2026-11-12/",
+          "pv": 1
+        },
+        {
+          "path": "/pulse-hub/daily/2026-11-13/",
           "pv": 1
         },
         {
           "path": "/pulse-hub/daily/2026-11-18/",
           "pv": 1
-        },
-        {
-          "path": "/pulse-hub/daily/2026-11-19/",
-          "pv": 1
-        },
-        {
-          "path": "/pulse-hub/daily/2026-11-22/",
-          "pv": 1
-        },
-        {
-          "path": "/pulse-hub/daily/2026-11-25/",
-          "pv": 1
         }
       ]
     },
     "repo-rank": {
-      "totalPv": 42,
-      "totalUv": 25,
-      "d30Pv": 41,
-      "d30Uv": 24,
+      "totalPv": 45,
+      "totalUv": 28,
+      "d30Pv": 44,
+      "d30Uv": 27,
       "series": [
         {
           "day": "2026-11-15",
@@ -842,7 +842,7 @@
         },
         {
           "day": "2026-12-14",
-          "pv": 0
+          "pv": 3
         }
       ],
       "top": [
@@ -891,6 +891,10 @@
           "pv": 1
         },
         {
+          "path": "/repo-rank/dev/dart/",
+          "pv": 1
+        },
+        {
           "path": "/repo-rank/dev/flutter/",
           "pv": 1
         },
@@ -919,11 +923,7 @@
           "pv": 1
         },
         {
-          "path": "/repo-rank/dev/svelte/",
-          "pv": 1
-        },
-        {
-          "path": "/repo-rank/dev/typescript/",
+          "path": "/repo-rank/dev/spring-boot/",
           "pv": 1
         }
       ]
@@ -1072,7 +1072,7 @@
     }
   },
   "total": {
-    "pv": 1266,
-    "uv": 474
+    "pv": 1272,
+    "uv": 480
   }
 }
