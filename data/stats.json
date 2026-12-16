@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T05:04:33.455Z",
+  "updatedAt": "2026-12-16T10:13:45.673Z",
   "window": 30,
   "sites": {
     "station": {
@@ -153,10 +153,10 @@
       ]
     },
     "cs-lab": {
-      "totalPv": 800,
-      "totalUv": 282,
-      "d30Pv": 589,
-      "d30Uv": 224,
+      "totalPv": 805,
+      "totalUv": 284,
+      "d30Pv": 594,
+      "d30Uv": 226,
       "series": [
         {
           "day": "2026-11-17",
@@ -276,13 +276,13 @@
         },
         {
           "day": "2026-12-16",
-          "pv": 20
+          "pv": 25
         }
       ],
       "top": [
         {
           "path": "/cs-lab/algorithms/",
-          "pv": 97
+          "pv": 98
         },
         {
           "path": "/cs-lab/",
@@ -337,12 +337,12 @@
           "pv": 13
         },
         {
-          "path": "/cs-lab/design-patterns/",
+          "path": "/cs-lab/algorithms/graph/dfs/",
           "pv": 11
         },
         {
-          "path": "/cs-lab/algorithms/graph/dfs/",
-          "pv": 10
+          "path": "/cs-lab/design-patterns/",
+          "pv": 11
         },
         {
           "path": "/cs-lab/algorithms/sorting/counting-sort/",
@@ -353,11 +353,11 @@
           "pv": 8
         },
         {
-          "path": "/cs-lab/algorithms/searching/linear-search/",
+          "path": "/cs-lab/algorithms/searching/binary-search/",
           "pv": 7
         },
         {
-          "path": "/cs-lab/data-structures/stack/",
+          "path": "/cs-lab/algorithms/searching/linear-search/",
           "pv": 7
         }
       ]
@@ -719,10 +719,10 @@
       ]
     },
     "repo-rank": {
-      "totalPv": 60,
-      "totalUv": 42,
-      "d30Pv": 57,
-      "d30Uv": 40,
+      "totalPv": 63,
+      "totalUv": 45,
+      "d30Pv": 60,
+      "d30Uv": 43,
       "series": [
         {
           "day": "2026-11-17",
@@ -842,13 +842,17 @@
         },
         {
           "day": "2026-12-16",
-          "pv": 2
+          "pv": 5
         }
       ],
       "top": [
         {
           "path": "/repo-rank/",
           "pv": 12
+        },
+        {
+          "path": "/repo-rank/sources/",
+          "pv": 4
         },
         {
           "path": "/repo-rank/ai/",
@@ -920,10 +924,6 @@
         },
         {
           "path": "/repo-rank/dev/flutter/",
-          "pv": 1
-        },
-        {
-          "path": "/repo-rank/dev/go/",
           "pv": 1
         }
       ]
@@ -1072,7 +1072,7 @@
     }
   },
   "total": {
-    "pv": 1323,
-    "uv": 508
+    "pv": 1331,
+    "uv": 513
   }
 }
