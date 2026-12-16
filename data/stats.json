@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T16:51:35.465Z",
+  "updatedAt": "2026-12-16T05:04:33.455Z",
   "window": 30,
   "sites": {
     "station": {
@@ -153,10 +153,10 @@
       ]
     },
     "cs-lab": {
-      "totalPv": 780,
-      "totalUv": 277,
-      "d30Pv": 569,
-      "d30Uv": 219,
+      "totalPv": 800,
+      "totalUv": 282,
+      "d30Pv": 589,
+      "d30Uv": 224,
       "series": [
         {
           "day": "2026-11-17",
@@ -276,13 +276,13 @@
         },
         {
           "day": "2026-12-16",
-          "pv": 0
+          "pv": 20
         }
       ],
       "top": [
         {
           "path": "/cs-lab/algorithms/",
-          "pv": 92
+          "pv": 97
         },
         {
           "path": "/cs-lab/",
@@ -290,31 +290,31 @@
         },
         {
           "path": "/cs-lab/algorithms/sorting/quick-sort/",
-          "pv": 49
+          "pv": 51
         },
         {
           "path": "/cs-lab/data-structures/",
-          "pv": 43
+          "pv": 44
         },
         {
           "path": "/cs-lab/algorithms/sorting/bubble-sort/",
-          "pv": 37
+          "pv": 39
         },
         {
           "path": "/cs-lab/algorithms/graph/bfs/",
-          "pv": 19
+          "pv": 20
         },
         {
           "path": "/cs-lab/git-workflow/",
+          "pv": 20
+        },
+        {
+          "path": "/cs-lab/algorithms/sorting/insertion-sort/",
           "pv": 18
         },
         {
           "path": "/cs-lab/algorithms/sorting/shell-sort/",
           "pv": 17
-        },
-        {
-          "path": "/cs-lab/algorithms/sorting/insertion-sort/",
-          "pv": 16
         },
         {
           "path": "/cs-lab/database/",
@@ -342,23 +342,23 @@
         },
         {
           "path": "/cs-lab/algorithms/graph/dfs/",
-          "pv": 9
+          "pv": 10
         },
         {
           "path": "/cs-lab/algorithms/sorting/counting-sort/",
-          "pv": 8
+          "pv": 9
         },
         {
           "path": "/cs-lab/data-structures/bst/",
           "pv": 8
         },
         {
-          "path": "/cs-lab/data-structures/stack/",
+          "path": "/cs-lab/algorithms/searching/linear-search/",
           "pv": 7
         },
         {
-          "path": "/cs-lab/algorithms/graph/kruskal/",
-          "pv": 6
+          "path": "/cs-lab/data-structures/stack/",
+          "pv": 7
         }
       ]
     },
@@ -719,10 +719,10 @@
       ]
     },
     "repo-rank": {
-      "totalPv": 58,
-      "totalUv": 40,
-      "d30Pv": 55,
-      "d30Uv": 38,
+      "totalPv": 60,
+      "totalUv": 42,
+      "d30Pv": 57,
+      "d30Uv": 40,
       "series": [
         {
           "day": "2026-11-17",
@@ -842,7 +842,7 @@
         },
         {
           "day": "2026-12-16",
-          "pv": 0
+          "pv": 2
         }
       ],
       "top": [
@@ -868,6 +868,10 @@
         },
         {
           "path": "/repo-rank/ai/agent-tools/",
+          "pv": 2
+        },
+        {
+          "path": "/repo-rank/dev/go/new/",
           "pv": 2
         },
         {
@@ -920,10 +924,6 @@
         },
         {
           "path": "/repo-rank/dev/go/",
-          "pv": 1
-        },
-        {
-          "path": "/repo-rank/dev/java/active/",
           "pv": 1
         }
       ]
@@ -1072,7 +1072,7 @@
     }
   },
   "total": {
-    "pv": 1301,
-    "uv": 501
+    "pv": 1323,
+    "uv": 508
   }
 }
