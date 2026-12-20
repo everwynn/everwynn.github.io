@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T15:56:13.566Z",
+  "updatedAt": "2026-12-20T01:59:04.050Z",
   "sites": [
     {
       "id": "cs-lab",
@@ -90,8 +90,8 @@
       ],
       "adapter": "repo-rank",
       "order": 20,
-      "lastCommitAt": "2026-12-19T02:23:25Z",
-      "dataUpdatedAt": "2026-12-19T02:16:05.844Z",
+      "lastCommitAt": "2026-12-19T16:03:23Z",
+      "dataUpdatedAt": "2026-12-19T15:56:02.555Z",
       "status": "ok",
       "statusLabel": "正常",
       "statusDetail": null,
