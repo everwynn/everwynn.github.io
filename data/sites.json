@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T09:33:56.371Z",
+  "updatedAt": "2026-12-20T11:03:43.345Z",
   "sites": [
     {
       "id": "cs-lab",
@@ -71,7 +71,7 @@
       "statusDetail": "18/22 源正常，1 个失败",
       "summary": {
         "label": "18/22 源正常",
-        "detail": "今日 69 条"
+        "detail": "今日 31 条"
       },
       "visibility": "public",
       "privateRounds": 0

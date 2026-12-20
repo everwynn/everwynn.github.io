@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-20T01:59:04.050Z",
+  "updatedAt": "2026-12-20T11:03:43.345Z",
   "window": 30,
   "sites": {
     "station": {
-      "totalPv": 169,
-      "totalUv": 85,
-      "d30Pv": 75,
-      "d30Uv": 47,
+      "totalPv": 171,
+      "totalUv": 86,
+      "d30Pv": 77,
+      "d30Uv": 48,
       "series": [
         {
           "day": "2026-11-21",
@@ -126,13 +126,13 @@
         },
         {
           "day": "2026-12-20",
-          "pv": 0
+          "pv": 2
         }
       ],
       "top": [
         {
           "path": "/",
-          "pv": 64
+          "pv": 66
         },
         {
           "path": "/cards/",
@@ -153,10 +153,10 @@
       ]
     },
     "cs-lab": {
-      "totalPv": 847,
-      "totalUv": 299,
-      "d30Pv": 541,
-      "d30Uv": 216,
+      "totalPv": 848,
+      "totalUv": 300,
+      "d30Pv": 542,
+      "d30Uv": 217,
       "series": [
         {
           "day": "2026-11-21",
@@ -276,7 +276,7 @@
         },
         {
           "day": "2026-12-20",
-          "pv": 0
+          "pv": 1
         }
       ],
       "top": [
@@ -305,11 +305,11 @@
           "pv": 19
         },
         {
-          "path": "/cs-lab/algorithms/graph/bfs/",
-          "pv": 17
+          "path": "/cs-lab/algorithms/sorting/insertion-sort/",
+          "pv": 18
         },
         {
-          "path": "/cs-lab/algorithms/sorting/insertion-sort/",
+          "path": "/cs-lab/algorithms/graph/bfs/",
           "pv": 17
         },
         {
@@ -719,10 +719,10 @@
       ]
     },
     "repo-rank": {
-      "totalPv": 79,
-      "totalUv": 60,
-      "d30Pv": 63,
-      "d30Uv": 57,
+      "totalPv": 80,
+      "totalUv": 61,
+      "d30Pv": 64,
+      "d30Uv": 58,
       "series": [
         {
           "day": "2026-11-21",
@@ -842,13 +842,13 @@
         },
         {
           "day": "2026-12-20",
-          "pv": 0
+          "pv": 1
         }
       ],
       "top": [
         {
           "path": "/repo-rank/",
-          "pv": 21
+          "pv": 22
         },
         {
           "path": "/repo-rank/sources/",
@@ -1072,7 +1072,7 @@
     }
   },
   "total": {
-    "pv": 1391,
-    "uv": 545
+    "pv": 1395,
+    "uv": 548
   }
 }
