@@ -17,6 +17,7 @@
 | [Stroke Annotation Tool](https://everwynn.github.io/stroke-annotation-tool/) | 工具 | 仓库最近提交 |
 | [Tech Radar](https://everwynn.github.io/tech-radar/) | 工具 | `data/catalog.json` |
 | [ToolHub](https://everwynn.github.io/tool-hub/) | 工具 | 仓库最近提交 |
+| [Road of the Day](https://everwynn.github.io/road-of-the-day/) | 体验 | 仓库最近提交 |
 
 ## 设计原则
 

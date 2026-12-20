@@ -87,4 +87,15 @@ export const sites = [
     adapter: 'commit',
     order: 70,
   },
+  {
+    id: 'road-of-the-day',
+    name: 'Road of the Day',
+    url: 'https://everwynn.github.io/road-of-the-day/',
+    repo: 'EverWynn/road-of-the-day',
+    category: 'experience',
+    description: '无尽风景公路漫游：低多边形 3D 单文件体验，五个风景带与程序化 WebAudio 音效',
+    tech: ['Three.js', 'esbuild', 'WebAudio'],
+    adapter: 'commit',
+    order: 80,
+  },
 ];

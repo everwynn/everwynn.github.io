@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T19:44:50.600Z",
+  "updatedAt": "2026-12-20T09:33:56.371Z",
   "sites": [
     {
       "id": "cs-lab",
@@ -38,14 +38,14 @@
       ],
       "adapter": "lucky",
       "order": 60,
-      "lastCommitAt": "2026-12-04T13:36:01Z",
-      "dataUpdatedAt": "2026-12-04T13:32:33.818Z",
+      "lastCommitAt": "2026-12-07T11:14:05Z",
+      "dataUpdatedAt": "2026-12-07T10:55:30.176Z",
       "status": "ok",
       "statusLabel": "正常",
-      "statusDetail": "最近成功 12-04",
+      "statusDetail": "最近成功 12-07",
       "summary": {
-        "label": "第 2026139 期",
-        "detail": "共 2097 期"
+        "label": "第 2026140 期",
+        "detail": "共 2098 期"
       },
       "visibility": "public",
       "privateRounds": 0
@@ -64,14 +64,14 @@
       ],
       "adapter": "pulse",
       "order": 10,
-      "lastCommitAt": "2026-12-04T16:58:02Z",
-      "dataUpdatedAt": "2026-12-04T16:57:54.535Z",
+      "lastCommitAt": "2026-12-20T04:55:24Z",
+      "dataUpdatedAt": "2026-12-20T04:55:16.415Z",
       "status": "warn",
       "statusLabel": "需关注",
       "statusDetail": "18/22 源正常，1 个失败",
       "summary": {
         "label": "18/22 源正常",
-        "detail": "今日 17 条"
+        "detail": "今日 31 条"
       },
       "visibility": "public",
       "privateRounds": 0
@@ -90,8 +90,8 @@
       ],
       "adapter": "repo-rank",
       "order": 20,
-      "lastCommitAt": "2026-12-04T11:42:48Z",
-      "dataUpdatedAt": "2026-12-04T11:34:03.267Z",
+      "lastCommitAt": "2026-12-20T02:05:38Z",
+      "dataUpdatedAt": "2026-12-20T01:58:15.788Z",
       "status": "ok",
       "statusLabel": "正常",
       "statusDetail": null,
@@ -161,8 +161,8 @@
       ],
       "adapter": "tech-radar",
       "order": 40,
-      "lastCommitAt": "2026-12-03T21:47:17Z",
-      "dataUpdatedAt": "2026-12-03T21:47:16.765Z",
+      "lastCommitAt": "2026-12-19T01:38:52Z",
+      "dataUpdatedAt": "2026-12-19T01:38:51.475Z",
       "status": "ok",
       "statusLabel": "正常",
       "statusDetail": null,
@@ -187,7 +187,30 @@
       ],
       "adapter": "commit",
       "order": 70,
-      "lastCommitAt": "2026-12-04T16:19:11Z",
+      "lastCommitAt": "2026-12-10T19:05:53Z",
+      "dataUpdatedAt": null,
+      "status": "ok",
+      "statusLabel": "正常",
+      "statusDetail": null,
+      "summary": null,
+      "visibility": "public",
+      "privateRounds": 0
+    },
+    {
+      "id": "road-of-the-day",
+      "name": "Road of the Day",
+      "url": "https://everwynn.github.io/road-of-the-day/",
+      "repo": "EverWynn/road-of-the-day",
+      "category": "experience",
+      "description": "无尽风景公路漫游：低多边形 3D 单文件体验，五个风景带与程序化 WebAudio 音效",
+      "tech": [
+        "Three.js",
+        "esbuild",
+        "WebAudio"
+      ],
+      "adapter": "commit",
+      "order": 80,
+      "lastCommitAt": "2026-12-20T09:18:46Z",
       "dataUpdatedAt": null,
       "status": "ok",
       "statusLabel": "正常",

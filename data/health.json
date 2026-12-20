@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-20T13:38:45.498Z",
+  "updatedAt": "2026-12-20T09:33:56.371Z",
   "sites": {
     "cs-lab": {
       "status": "ok",
@@ -30,6 +30,10 @@
       "reason": null
     },
     "tool-hub": {
+      "status": "ok",
+      "reason": null
+    },
+    "road-of-the-day": {
       "status": "ok",
       "reason": null
     }
