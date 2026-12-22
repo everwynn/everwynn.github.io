@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-21T20:17:44.577Z",
+  "updatedAt": "2026-12-22T03:57:39.693Z",
   "window": 30,
   "sites": {
     "station": {
-      "totalPv": 176,
-      "totalUv": 87,
-      "d30Pv": 81,
-      "d30Uv": 48,
+      "totalPv": 178,
+      "totalUv": 88,
+      "d30Pv": 83,
+      "d30Uv": 49,
       "series": [
         {
           "day": "2026-11-23",
@@ -126,13 +126,13 @@
         },
         {
           "day": "2026-12-22",
-          "pv": 0
+          "pv": 2
         }
       ],
       "top": [
         {
           "path": "/",
-          "pv": 70
+          "pv": 72
         },
         {
           "path": "/cards/",
@@ -153,10 +153,10 @@
       ]
     },
     "cs-lab": {
-      "totalPv": 904,
-      "totalUv": 320,
-      "d30Pv": 553,
-      "d30Uv": 221,
+      "totalPv": 935,
+      "totalUv": 330,
+      "d30Pv": 584,
+      "d30Uv": 231,
       "series": [
         {
           "day": "2026-11-23",
@@ -276,36 +276,36 @@
         },
         {
           "day": "2026-12-22",
-          "pv": 2
+          "pv": 33
         }
       ],
       "top": [
         {
           "path": "/cs-lab/algorithms/",
-          "pv": 89
-        },
-        {
-          "path": "/cs-lab/",
-          "pv": 61
+          "pv": 96
         },
         {
           "path": "/cs-lab/algorithms/sorting/bubble-sort/",
-          "pv": 56
+          "pv": 72
+        },
+        {
+          "path": "/cs-lab/",
+          "pv": 64
         },
         {
           "path": "/cs-lab/algorithms/sorting/quick-sort/",
-          "pv": 48
+          "pv": 50
         },
         {
           "path": "/cs-lab/data-structures/",
           "pv": 42
         },
         {
-          "path": "/cs-lab/algorithms/graph/bfs/",
-          "pv": 17
+          "path": "/cs-lab/algorithms/sorting/insertion-sort/",
+          "pv": 18
         },
         {
-          "path": "/cs-lab/algorithms/sorting/insertion-sort/",
+          "path": "/cs-lab/algorithms/graph/bfs/",
           "pv": 17
         },
         {
@@ -325,11 +325,11 @@
           "pv": 13
         },
         {
-          "path": "/cs-lab/algorithms/sorting/heap-sort/",
-          "pv": 12
+          "path": "/cs-lab/design-patterns/",
+          "pv": 13
         },
         {
-          "path": "/cs-lab/design-patterns/",
+          "path": "/cs-lab/algorithms/sorting/heap-sort/",
           "pv": 12
         },
         {
@@ -345,11 +345,11 @@
           "pv": 9
         },
         {
-          "path": "/cs-lab/algorithms/searching/binary-search/",
-          "pv": 7
+          "path": "/cs-lab/algorithms/searching/linear-search/",
+          "pv": 8
         },
         {
-          "path": "/cs-lab/algorithms/searching/linear-search/",
+          "path": "/cs-lab/algorithms/searching/binary-search/",
           "pv": 7
         },
         {
@@ -509,10 +509,10 @@
       ]
     },
     "pulse-hub": {
-      "totalPv": 138,
-      "totalUv": 67,
-      "d30Pv": 84,
-      "d30Uv": 43,
+      "totalPv": 148,
+      "totalUv": 69,
+      "d30Pv": 94,
+      "d30Uv": 45,
       "series": [
         {
           "day": "2026-11-23",
@@ -632,21 +632,21 @@
         },
         {
           "day": "2026-12-22",
-          "pv": 0
+          "pv": 10
         }
       ],
       "top": [
         {
           "path": "/pulse-hub/",
-          "pv": 35
+          "pv": 41
+        },
+        {
+          "path": "/pulse-hub/channel/ai/",
+          "pv": 11
         },
         {
           "path": "/pulse-hub/channel/tech/",
           "pv": 8
-        },
-        {
-          "path": "/pulse-hub/channel/ai/",
-          "pv": 7
         },
         {
           "path": "/pulse-hub/channel/finance/",
@@ -719,10 +719,10 @@
       ]
     },
     "repo-rank": {
-      "totalPv": 81,
-      "totalUv": 62,
-      "d30Pv": 64,
-      "d30Uv": 58,
+      "totalPv": 84,
+      "totalUv": 65,
+      "d30Pv": 67,
+      "d30Uv": 61,
       "series": [
         {
           "day": "2026-11-23",
@@ -842,13 +842,13 @@
         },
         {
           "day": "2026-12-22",
-          "pv": 0
+          "pv": 3
         }
       ],
       "top": [
         {
           "path": "/repo-rank/",
-          "pv": 21
+          "pv": 24
         },
         {
           "path": "/repo-rank/sources/",
@@ -1072,7 +1072,7 @@
     }
   },
   "total": {
-    "pv": 1458,
-    "uv": 571
+    "pv": 1504,
+    "uv": 587
   }
 }
