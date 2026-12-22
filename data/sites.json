@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T03:57:39.693Z",
+  "updatedAt": "2026-12-22T17:59:44.156Z",
   "sites": [
     {
       "id": "cs-lab",
@@ -40,9 +40,9 @@
       "order": 60,
       "lastCommitAt": "2026-12-07T11:14:05Z",
       "dataUpdatedAt": "2026-12-07T10:55:30.176Z",
-      "status": "ok",
-      "statusLabel": "正常",
-      "statusDetail": "最近成功 12-07",
+      "status": "warn",
+      "statusLabel": "需关注",
+      "statusDetail": "数据超过 14 天未更新",
       "summary": {
         "label": "第 2026140 期",
         "detail": "共 2098 期"
@@ -64,14 +64,14 @@
       ],
       "adapter": "pulse",
       "order": 10,
-      "lastCommitAt": "2026-12-21T17:53:31Z",
-      "dataUpdatedAt": "2026-12-21T17:53:24.642Z",
+      "lastCommitAt": "2026-12-22T15:51:24Z",
+      "dataUpdatedAt": "2026-12-22T15:51:17.529Z",
       "status": "warn",
       "statusLabel": "需关注",
       "statusDetail": "18/22 源正常，1 个失败",
       "summary": {
         "label": "18/22 源正常",
-        "detail": "今日 26 条"
+        "detail": "今日 137 条"
       },
       "visibility": "public",
       "privateRounds": 0
@@ -90,8 +90,8 @@
       ],
       "adapter": "repo-rank",
       "order": 20,
-      "lastCommitAt": "2026-12-21T20:25:07Z",
-      "dataUpdatedAt": "2026-12-21T20:17:12.891Z",
+      "lastCommitAt": "2026-12-22T04:05:00Z",
+      "dataUpdatedAt": "2026-12-22T03:57:26.286Z",
       "status": "ok",
       "statusLabel": "正常",
       "statusDetail": null,
