@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T17:47:52.717Z",
+  "updatedAt": "2026-12-25T03:12:13.309Z",
   "window": 30,
   "sites": {
     "station": {
@@ -363,10 +363,10 @@
       ]
     },
     "lucky-hub": {
-      "totalPv": 159,
-      "totalUv": 35,
-      "d30Pv": 129,
-      "d30Uv": 28,
+      "totalPv": 160,
+      "totalUv": 36,
+      "d30Pv": 130,
+      "d30Uv": 29,
       "series": [
         {
           "day": "2026-11-26",
@@ -486,13 +486,13 @@
         },
         {
           "day": "2026-12-25",
-          "pv": 0
+          "pv": 1
         }
       ],
       "top": [
         {
           "path": "/lucky-hub/",
-          "pv": 59
+          "pv": 60
         },
         {
           "path": "/lucky-hub/analysis/",
@@ -719,10 +719,10 @@
       ]
     },
     "repo-rank": {
-      "totalPv": 95,
-      "totalUv": 74,
-      "d30Pv": 72,
-      "d30Uv": 67,
+      "totalPv": 98,
+      "totalUv": 76,
+      "d30Pv": 75,
+      "d30Uv": 69,
       "series": [
         {
           "day": "2026-11-26",
@@ -842,17 +842,21 @@
         },
         {
           "day": "2026-12-25",
-          "pv": 0
+          "pv": 3
         }
       ],
       "top": [
         {
           "path": "/repo-rank/",
-          "pv": 31
+          "pv": 32
         },
         {
           "path": "/repo-rank/sources/",
           "pv": 6
+        },
+        {
+          "path": "/repo-rank/books/",
+          "pv": 2
         },
         {
           "path": "/repo-rank/dev/go/new/",
@@ -920,10 +924,6 @@
         },
         {
           "path": "/repo-rank/dev/dart/active/",
-          "pv": 1
-        },
-        {
-          "path": "/repo-rank/dev/dart/new/",
           "pv": 1
         }
       ]
@@ -1072,7 +1072,7 @@
     }
   },
   "total": {
-    "pv": 1592,
-    "uv": 637
+    "pv": 1596,
+    "uv": 640
   }
 }
