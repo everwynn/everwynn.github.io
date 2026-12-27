@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T16:52:48.414Z",
+  "updatedAt": "2026-12-27T02:39:35.880Z",
   "window": 30,
   "sites": {
     "station": {
@@ -161,10 +161,10 @@
       ]
     },
     "cs-lab": {
-      "totalPv": 1003,
-      "totalUv": 365,
-      "d30Pv": 510,
-      "d30Uv": 219,
+      "totalPv": 1004,
+      "totalUv": 366,
+      "d30Pv": 511,
+      "d30Uv": 220,
       "series": [
         {
           "day": "2026-11-28",
@@ -284,13 +284,13 @@
         },
         {
           "day": "2026-12-27",
-          "pv": 0
+          "pv": 1
         }
       ],
       "top": [
         {
           "path": "/cs-lab/algorithms/sorting/bubble-sort/",
-          "pv": 86
+          "pv": 87
         },
         {
           "path": "/cs-lab/algorithms/",
@@ -371,10 +371,10 @@
       ]
     },
     "lucky-hub": {
-      "totalPv": 168,
-      "totalUv": 44,
-      "d30Pv": 89,
-      "d30Uv": 33,
+      "totalPv": 170,
+      "totalUv": 46,
+      "d30Pv": 91,
+      "d30Uv": 35,
       "series": [
         {
           "day": "2026-11-28",
@@ -494,13 +494,13 @@
         },
         {
           "day": "2026-12-27",
-          "pv": 0
+          "pv": 2
         }
       ],
       "top": [
         {
           "path": "/lucky-hub/",
-          "pv": 48
+          "pv": 50
         },
         {
           "path": "/lucky-hub/analysis/",
@@ -727,10 +727,10 @@
       ]
     },
     "repo-rank": {
-      "totalPv": 102,
-      "totalUv": 79,
-      "d30Pv": 78,
-      "d30Uv": 71,
+      "totalPv": 103,
+      "totalUv": 80,
+      "d30Pv": 79,
+      "d30Uv": 72,
       "series": [
         {
           "day": "2026-11-28",
@@ -850,13 +850,13 @@
         },
         {
           "day": "2026-12-27",
-          "pv": 0
+          "pv": 1
         }
       ],
       "top": [
         {
           "path": "/repo-rank/",
-          "pv": 34
+          "pv": 35
         },
         {
           "path": "/repo-rank/sources/",
@@ -1080,7 +1080,7 @@
     }
   },
   "total": {
-    "pv": 1631,
-    "uv": 670
+    "pv": 1635,
+    "uv": 674
   }
 }
