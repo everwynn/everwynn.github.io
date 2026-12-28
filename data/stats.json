@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T17:24:37.875Z",
+  "updatedAt": "2026-12-28T02:54:55.800Z",
   "window": 30,
   "sites": {
     "station": {
@@ -161,10 +161,10 @@
       ]
     },
     "cs-lab": {
-      "totalPv": 1022,
-      "totalUv": 372,
-      "d30Pv": 509,
-      "d30Uv": 224,
+      "totalPv": 1028,
+      "totalUv": 373,
+      "d30Pv": 515,
+      "d30Uv": 225,
       "series": [
         {
           "day": "2026-11-29",
@@ -284,17 +284,17 @@
         },
         {
           "day": "2026-12-28",
-          "pv": 0
+          "pv": 6
         }
       ],
       "top": [
         {
           "path": "/cs-lab/algorithms/sorting/bubble-sort/",
-          "pv": 89
+          "pv": 90
         },
         {
           "path": "/cs-lab/algorithms/",
-          "pv": 80
+          "pv": 83
         },
         {
           "path": "/cs-lab/",
@@ -310,7 +310,7 @@
         },
         {
           "path": "/cs-lab/algorithms/sorting/insertion-sort/",
-          "pv": 18
+          "pv": 19
         },
         {
           "path": "/cs-lab/algorithms/sorting/shell-sort/",
@@ -338,7 +338,7 @@
         },
         {
           "path": "/cs-lab/algorithms/sorting/selection-sort/",
-          "pv": 11
+          "pv": 12
         },
         {
           "path": "/cs-lab/algorithms/sorting/counting-sort/",
@@ -1080,7 +1080,7 @@
     }
   },
   "total": {
-    "pv": 1659,
-    "uv": 685
+    "pv": 1665,
+    "uv": 686
   }
 }
