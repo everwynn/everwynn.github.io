@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T18:51:02.397Z",
+  "updatedAt": "2027-01-01T03:50:35.038Z",
   "sites": [
     {
       "id": "cs-lab",
@@ -90,8 +90,8 @@
       ],
       "adapter": "repo-rank",
       "order": 20,
-      "lastCommitAt": "2026-12-31T03:51:09Z",
-      "dataUpdatedAt": "2026-12-31T03:43:52.504Z",
+      "lastCommitAt": "2026-12-31T18:58:22Z",
+      "dataUpdatedAt": "2026-12-31T18:51:06.184Z",
       "status": "ok",
       "statusLabel": "正常",
       "statusDetail": null,
@@ -161,8 +161,8 @@
       ],
       "adapter": "tech-radar",
       "order": 40,
-      "lastCommitAt": "2026-12-30T02:58:22Z",
-      "dataUpdatedAt": "2026-12-30T02:58:21.722Z",
+      "lastCommitAt": "2027-01-01T03:10:44Z",
+      "dataUpdatedAt": "2027-01-01T03:10:44.001Z",
       "status": "ok",
       "statusLabel": "正常",
       "statusDetail": null,
